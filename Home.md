@@ -1,1 +1,1 @@
-[Thrift: The Missing Guide](http://diwakergupta.github.io/thrift-missing-guide/)
+just records useful articles
